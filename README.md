@@ -11,27 +11,29 @@ streamlit run app.py
 
 Or on Windows: double-click `run_search.bat`.
 
-## Push to GitHub
+## Push to GitHub (Git Bash)
 
-Git is initialized and the first commit is already created in this folder.
+1. On GitHub, create a **new empty** repository (no README, no `.gitignore` template).
+2. In **Git Bash**, go to this project and use normal Git commands:
 
-**Option A — GitHub CLI (fastest)**  
-Install [GitHub CLI](https://cli.github.com/) if needed, then in PowerShell:
+```bash
+cd /c/Users/Admin/Desktop/Hajj-931
 
-```powershell
-cd "C:\Users\Admin\Desktop\Hajj-931"
-gh auth login
-.\Push-ToGitHub.ps1
+git status
+git branch
+git log --oneline -3
+
+git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git remote -v
+
+git push -u origin main
 ```
 
-By default the script creates a **private** repo named `hajj-931` and pushes `main`. To use another name: `.\Push-ToGitHub.ps1 -RepoName "my-hajj-app"`.
+If `origin` already exists but points to the wrong URL:
 
-**Option B — GitHub website**  
-Create a new empty repository (no README) on GitHub, then:
-
-```powershell
-cd "C:\Users\Admin\Desktop\Hajj-931"
-git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+```bash
+git remote set-url origin https://github.com/YOUR_USER/YOUR_REPO.git
+git remote -v
 git push -u origin main
 ```
 
