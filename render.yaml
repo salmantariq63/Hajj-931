@@ -1,0 +1,9 @@
+# Optional: deploy on https://render.com (works with private GitHub repos on free tier).
+# New Web Service → Connect repo → Render reads this file, or paste build/start commands manually.
+services:
+  - type: web
+    name: hajj-931-search
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port=$PORT --server.address=0.0.0.0 --server.headless true
