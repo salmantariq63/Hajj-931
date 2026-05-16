@@ -13,8 +13,7 @@ Or on Windows: double-click `run_search.bat`.
 
 ## Push to GitHub (Git Bash)
 
-1. On GitHub, create a **new empty** repository (no README, no `.gitignore` template).
-2. In **Git Bash**, go to this project and use normal Git commands:
+Remote for this project: **[github.com/salmantariq63/Hajj-931](https://github.com/salmantariq63/Hajj-931)**.
 
 ```bash
 cd /c/Users/Admin/Desktop/Hajj-931
@@ -23,16 +22,16 @@ git status
 git branch
 git log --oneline -3
 
-git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git remote add origin https://github.com/salmantariq63/Hajj-931.git
 git remote -v
 
 git push -u origin main
 ```
 
-If `origin` already exists but points to the wrong URL:
+If `origin` already exists but points elsewhere:
 
 ```bash
-git remote set-url origin https://github.com/YOUR_USER/YOUR_REPO.git
+git remote set-url origin https://github.com/salmantariq63/Hajj-931.git
 git remote -v
 git push -u origin main
 ```
