@@ -40,10 +40,13 @@ git push -u origin main
 
 ### Streamlit Community Cloud (recommended)
 
-1. Push this repo to GitHub (already set up if you cloned from GitHub).
+Deploy **only from the website**, wired to GitHub—not from an IDE “Deploy” that uses a local folder Streamlit cannot see.
+
+1. Confirm the code is on GitHub: [salmantariq63/Hajj-931](https://github.com/salmantariq63/Hajj-931) (branch **`main`**, file **`app.py`** visible).
 2. Open [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
-3. **Create app** → pick this repository → branch `main` → main file **`app.py`** → Deploy.
-4. If the repo is **private**: in Community Cloud go to **Settings → Linked accounts** and grant access to private repositories (GitHub will ask for extra permissions).
+3. **Create app** (or **New app**) → **Repository**: choose **`salmantariq63/Hajj-931`** from the GitHub list → **Branch** `main` → **Main file path** `app.py` → **Deploy**.
+4. If you see **“Unable to deploy” / “not connected to a remote GitHub repository”**, you started deploy from a local-only flow. Cancel that, go back to step 2, and create the app by **selecting the GitHub repo** as above (do not rely on a disconnected local workspace).
+5. If the repo is **private**: Community Cloud → **Settings → Linked accounts** → allow access to private repositories (GitHub will ask for extra permissions).
 
 ### Render (alternative)
 
