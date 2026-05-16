@@ -6,7 +6,7 @@ param(
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
-$null = gh auth status 2>&1
+cmd /c "gh auth status >nul 2>nul"
 if ($LASTEXITCODE -ne 0) {
     Write-Host "Not logged in. Run: gh auth login" -ForegroundColor Yellow
     exit 1
